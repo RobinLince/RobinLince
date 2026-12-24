@@ -1,19 +1,20 @@
 # Hi, I'm Robin 👋
+## AKA Legendary_igirl
 
 **COBOL & IBM i developer with a React/JavaScript toolkit**
+
 Graduate of the NeXTLegacy COBOL program at Mississippi Coding Academies, building reliable software for the systems that keep businesses running.
 
-I'm looking for **junior developer roles** where I can work on legacy modernization, business applications, or full-stack projects.
+Never stop learning 🏫
 
 ---
 
 ## 🔧 What I work with
- 
-| | |
+
+| Area | Tools |
 | --- | --- |
 | **Legacy / IBM i** | ILE COBOL · IBM i (AS/400) · DB2 for i · Embedded SQL · CL · DDS / 5250 screens |
 | **Web** | JavaScript · React · HTML · Git |
-
 ---
 
 ## ⭐ Featured project
@@ -41,30 +42,13 @@ A full-stack IBM i application that takes manufacturing defect data from a CSV f
 
 ## 🌱 Currently
 
-- Building more projects that pair legacy back ends with modern front ends
+- Learning RPG and Fortran
+- Building projects that pair legacy back ends with modern front ends
 - Sharpening my SQL and JavaScript skills
-- Learning IBM Z using IBM ZXplore
-- Looking for my first COBOL or back-end developer role 
-
 ---
 
 ## 📫 Let's connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/robinwynn)
-- 🎥 [YouTube](http://www.youtube.com/@robinwynn6963)
-- ✉️ robinmarielince@gmail.com
-
-<!--
-**Robin-Wynn/Robin-Wynn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 [LinkedIn](https://www.linkedin.com/in/robinlince/)
+- 🎥 [YouTube](https://www.youtube.com/@Legendary_iGirl)
+- 📝 [Twitter](https://x.com/Legendary_igirl)
