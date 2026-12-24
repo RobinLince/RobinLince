@@ -1,5 +1,5 @@
 # Hi, I'm Robin 👋
-## AKA Legendary_igirl
+## AKA Legendary_iGirl
 
 **COBOL & IBM i developer with a React/JavaScript toolkit**
 
